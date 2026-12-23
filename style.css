@@ -22,21 +22,24 @@ mark.ro{background:var(--rosa)}
 .pol{position:relative;background:#FDFBF7;padding:12px 12px 0;box-shadow:0 2px 2px rgba(110,78,46,.15),0 12px 22px -8px rgba(110,78,46,.32)}
 .pol img{display:block;width:100%}
 .pol span{display:block;text-align:center;font:400 29px/1 var(--serif);padding:.45em 0 .55em}
-.hallo{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center;padding:30px 24px 58px 0}
+.hallo{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:end;padding:30px 24px 40px 0}
+.hallo>div{padding-bottom:34px}
 .hallo h1{font-size:clamp(54px,7.4vw,92px);line-height:.98}
 .hallo p{font-size:19px;max-width:29em;color:var(--text);margin-top:20px}
 .hallo .pol{transform:rotate(2.5deg)}
 .hallo .pol img{aspect-ratio:1;object-fit:cover;object-position:50% 12%}
-.filter{display:flex;gap:10px;margin-bottom:18px}
-.filter button{font:600 15.5px/1.2 var(--sans);color:var(--ink);background:var(--papier);border:1.5px solid var(--linie);padding:13px 20px;min-height:46px;cursor:pointer;transition:background .15s}
-.filter button:hover{background:#fff}.filter button[aria-pressed=true]{background:var(--gelb);border-color:#E0CB78}
-.filter button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+/* Karteireiter, sitzen direkt auf dem Rahmen der Pinnwand */
+.filter{display:flex;gap:5px;padding-left:22px;position:relative;z-index:1}
+.filter button{font:400 27px/1 var(--serif);color:var(--text);background:#EDE0CD;border:1px solid var(--linie);border-bottom:0;border-radius:9px 9px 0 0;padding:12px 20px 11px;min-height:50px;margin-top:5px;cursor:pointer;transition:background .15s,color .15s}
+.filter button:hover{background:#F4EADB;color:var(--ink)}
+.filter button[aria-pressed=true]{background:var(--papier);color:var(--ink);margin:0 0 -2px;padding-bottom:18px}
+.filter button span{padding:0 .2em .04em}.filter button[aria-pressed=true] span{background:var(--gelb)}
+.filter button:focus-visible{outline:3px solid var(--ink);outline-offset:-5px}
 /* Pinnwand */
 .wand{background-color:#DDC4A0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .16 0 0 0 1.5 -.62'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23k)'/%3E%3C/svg%3E");border:14px solid #FCF9F2;box-shadow:0 0 0 1px #DDD1BF,0 14px 26px -10px rgba(110,78,46,.35),inset 0 3px 10px rgba(80,50,25,.28);padding:52px 48px 50px;margin-bottom:64px}
 .liste{display:flex;flex-wrap:wrap;justify-content:center;gap:44px}
 .liste .ding{width:calc(50% - 22px)}.liste .ding[hidden]{display:none}
 .liste .ding:nth-child(odd){transform:rotate(-.7deg)}.liste .ding:nth-child(even){transform:rotate(.6deg)}
-.pin{position:absolute;top:-9px;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:radial-gradient(circle at 36% 32%,#D98C88 0 12%,#A94F4F 34%,#833838 100%);box-shadow:2px 7px 6px rgba(70,40,20,.38);z-index:2}
 .ding{display:flex;flex-direction:column;padding:32px 30px 24px}
 .ding h2{font-size:42px;line-height:1.08;margin-top:20px}
 .ding p{color:var(--text);margin:8px 0 18px;font-size:16px;line-height:1.45}
@@ -71,13 +74,12 @@ footer{border-top:1.5px solid var(--linie);padding:22px 0 40px;font-size:14px;co
 .legal h1{font-size:62px;line-height:1.05;margin-bottom:14px}.legal h2{font-size:27px;margin:30px 0 6px}.legal p{color:var(--text);line-height:1.7;margin-bottom:8px;overflow-wrap:break-word}
 @media (max-width:760px){
  .wrap{padding:0 16px}.top{padding:16px 0}
- .hallo{grid-template-columns:1fr 118px;gap:14px 18px;padding:8px 6px 34px 0;align-items:center}
+ .hallo{grid-template-columns:1fr 118px;gap:14px 18px;padding:8px 6px 26px 0;align-items:center}
  .hallo>div{display:contents}.hallo h1{font-size:clamp(40px,12vw,56px)}.hallo p{grid-column:1/-1;font-size:16.5px;margin-top:0;order:3}
  .hallo .pol{padding:7px 7px 0}.hallo .pol span{font-size:19px}.hallo .tape{width:52px;height:18px;margin-left:-26px;top:-9px}
- .filter{gap:8px;margin-bottom:14px}.filter button{padding:12px 14px;font-size:15px}
+ .filter{gap:4px;padding-left:4px}.filter button{padding:12px 11px 10px;font-size:23px;min-height:47px}.filter button[aria-pressed=true]{padding-bottom:17px}
  .wand{margin:0 -8px 44px;border-width:7px;padding:24px 9px 22px}.liste{gap:10px}.liste .ding{width:calc(50% - 5px)}
- .pin{width:19px;height:19px;margin-left:-9.5px;top:-7px}
- .ding{padding:20px 11px 10px}
+ .ding{padding:20px 11px 10px}.ding .tape{width:56px;height:19px;margin-left:-28px;top:-9px}
  .ding h2{font-size:clamp(25px,7.6vw,34px);margin-top:12px}.ding p{font-size:14.5px;line-height:1.4;margin:6px 0 14px}
  .ding .btn{font-size:15px;padding:13px 4px}.zwei{font-size:14.5px;padding:12px 0}
  .bild{height:142px}.bild .pol{width:56%;padding:5px 5px 0}.bild .pol span{font-size:14.5px}

@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F6EDE0">
 <link rel="preload" href="instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <div class="wrap">
@@ -29,8 +29,13 @@
     <figure class="pol"><i class="tape"></i><img src="marleen-foto.jpg" alt="Marleen lächelt in die Kamera"><span>Marleen</span></figure>
   </section>
 
-  <main class="liste">
-    <article class="papier ding" id="planer"><i class="tape"></i>
+  <main>
+   <div class="filter" role="group" aria-label="Pinnwand filtern">
+    <button type="button" data-f="alle" aria-pressed="true">Alle</button><button type="button" data-f="planer" aria-pressed="false">Planer</button><button type="button" data-f="skill" aria-pressed="false">Agent Skills</button>
+   </div>
+   <div class="wand">
+    <div class="liste">
+    <article class="papier ding" id="planer" data-art="planer"><i class="pin"></i>
       <div class="bild" aria-hidden="true">
         <img class="st s1" src="fernrohr.webp" alt=""><img class="st s2" src="ziel.webp" alt="">
         <figure class="pol"><img src="planer.webp" alt=""><span>Mein 2027</span></figure>
@@ -42,7 +47,7 @@
       <a class="zwei" href="ki.html">Mit KI planen</a>
     </article>
 
-    <article class="papier ding" id="skills"><i class="tape"></i>
+    <article class="papier ding" id="skills" data-art="skill"><i class="pin"></i>
       <div class="bild" aria-hidden="true">
         <div class="team">
           <div class="term"><b>Terminal Team</b><span>Du sprichst nur mit mir.</span></div>
@@ -55,6 +60,8 @@
       <a class="btn" href="https://github.com/maarrleeeen/claude-terminal-team/archive/refs/heads/main.zip">Skill laden</a>
       <a class="zwei" href="https://github.com/maarrleeeen/claude-terminal-team" target="_blank" rel="noopener">Anleitung ↗</a>
     </article>
+    </div>
+   </div>
   </main>
 
   <footer>
@@ -71,6 +78,12 @@ document.querySelectorAll('.papier').forEach(function(p,n){
     i.style.clipPath='polygon('+P.map(function(q){return q[0].toFixed(1)+'px '+q[1].toFixed(1)+'px'}).join(',')+')'}
   reiss();if(window.ResizeObserver)new ResizeObserver(reiss).observe(p);
 });
+// Pinnwand filtern. Neue Karte: article mit data-art="planer" oder "skill" (oder neuer Art plus Button)
+var F=document.querySelectorAll('.filter button');
+F.forEach(function(b){b.onclick=function(){
+  F.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  document.querySelectorAll('.ding').forEach(function(k){k.hidden=b.dataset.f!=='alle'&&k.dataset.art!==b.dataset.f});
+}});
 </script>
 </body>
 </html>

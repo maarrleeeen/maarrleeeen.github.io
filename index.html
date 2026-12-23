@@ -3,61 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marleen’s Skills</title>
-<meta name="description" content="Claude-Skills, mit denen ich jeden Tag baue.">
-<link rel="stylesheet" href="style.css?v=7">
+<title>Marleens Toolbox</title>
+<meta name="description" content="Planer und Agent Skills von Marleen, kostenlos zum Herunterladen.">
+<meta property="og:title" content="Marleens Toolbox">
+<meta property="og:description" content="2027 Planer und Agent Skills, kostenlos zum Herunterladen.">
+<meta property="og:image" content="https://maarrleeeen.github.io/vorschau.jpg">
+<meta property="og:url" content="https://maarrleeeen.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6EDE0">
+<link rel="preload" href="instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="logo" href="index.html">Marleen’s Skills</a>
-    <nav><a href="#skills">Skills</a><a href="https://www.instagram.com/maarrleeeen/" target="_blank" rel="noopener">Instagram ↗</a></nav>
+    <a class="logo" href="index.html">Marleens Toolbox</a>
+    <nav><a href="https://www.instagram.com/maarrleeeen/" target="_blank" rel="noopener">Instagram ↗</a></nav>
   </header>
 
-  <section class="intro">
-    <div class="txt">
-      <div class="eyebrow">Hey 👋</div>
-      <h1>Ich bin <em>Marleen.</em></h1>
-      <p>Ich gründe gerade Marlu und Zauberspiele und baue permanent coolen Stuff. Hier ist ein bisschen davon.</p>
+  <section class="hallo">
+    <div>
+      <h1>Hey, ich bin Marleen</h1>
+      <p>Ich gründe gerade Marlu und Zauberspiele. Was mir dabei hilft, teile ich hier mit dir. Alles kostenlos.</p>
     </div>
-    <figure class="pic">
-      <img src="marleen-foto.jpg" alt="Marleen">
-      <span class="note n1">das bin ich ✨</span>
-      <span class="note n2">Gründerin von Marlu &amp; Zauberspiele</span>
-      <svg class="arr a1" viewBox="0 0 80 60" aria-hidden="true"><path d="M5 8 C30 4, 55 18, 68 48" /><path d="M58 44 L68 50 L70 38"/></svg>
-      <svg class="arr a2" viewBox="0 0 80 60" aria-hidden="true"><path d="M75 52 C50 56, 22 42, 12 12"/><path d="M6 22 L12 10 L22 18"/></svg>
-    </figure>
+    <figure class="pol"><i class="tape"></i><img src="marleen-foto.jpg" alt="Marleen lächelt in die Kamera"><span>Marleen</span></figure>
   </section>
 
-
-  <section class="lib" id="skills">
-    <h2 class="sec">Meine kostenlosen Skills für dich</h2>
-    <article class="skill">
-      <div class="left">
-        <div class="tag"><span>Skill No. 01</span><span class="badge">kostenlos</span></div>
-        <h2>Terminal Team</h2>
-        <p class="lead">Mehrere Claude-Code-Terminals arbeiten wie ein Team. Du sprichst nur mit einem.</p>
-        <a class="btn" href="https://github.com/maarrleeeen/claude-terminal-team/archive/refs/heads/main.zip">Skill herunterladen</a>
-        <a class="sub" href="https://github.com/maarrleeeen/claude-terminal-team" target="_blank" rel="noopener">Anleitung ↗</a>
-        <p class="meta">macOS · Claude Code, Cursor, VS Code</p>
+  <main class="liste">
+    <article class="papier ding" id="planer"><i class="tape"></i>
+      <div class="bild" aria-hidden="true">
+        <img class="st s1" src="fernrohr.webp" alt=""><img class="st s2" src="ziel.webp" alt="">
+        <figure class="pol"><img src="planer.webp" alt=""><span>Mein 2027</span></figure>
+        <img class="st s3" src="checkliste.webp" alt=""><img class="st s4" src="meilenstein.webp" alt="">
       </div>
-      <div class="flow">
-        <div class="hq">
-          <b>🧭 Kommandozentrale</b>
-          <ul><li>📝 macht zuerst den Plan</li><li>🙋 sammelt alle Fragen</li><li>↩️ gibt deine Antworten weiter</li></ul>
-        </div>
-        <div class="lines" aria-hidden="true"></div>
-        <div class="agents"><span>🤖 Agent 1</span><span>🤖 Agent 2</span><span>🤖 Agent 3</span><span>🤖 Agent 4</span><span>🤖 Agent 5</span></div>
-        <p class="hint">Deine Rollen, dein Plan.</p>
-      </div>
+      <h2><mark>2027 Planer</mark></h2>
+      <p>Dein Jahresplan in 7 Schritten, als PDF oder mit KI.</p>
+      <a class="btn" href="jahresplan-2027.pdf" target="_blank" rel="noopener">PDF öffnen</a>
+      <a class="zwei" href="ki.html">Mit KI planen</a>
     </article>
-  </section>
 
+    <article class="papier ding" id="skills"><i class="tape"></i>
+      <div class="bild" aria-hidden="true">
+        <div class="team">
+          <div class="term"><b>Terminal Team</b><span>Du sprichst nur mit mir.</span></div>
+          <svg class="faden" viewBox="0 0 400 60" preserveAspectRatio="none"><g fill="none" stroke="#E0BF55" stroke-width="3.5" stroke-linecap="round"><path vector-effect="non-scaling-stroke" d="M200 0C200 34 40 22 40 60"/><path vector-effect="non-scaling-stroke" d="M200 0C200 34 120 26 120 60"/><path vector-effect="non-scaling-stroke" d="M200 0V60"/><path vector-effect="non-scaling-stroke" d="M200 0C200 34 280 26 280 60"/><path vector-effect="non-scaling-stroke" d="M200 0C200 34 360 22 360 60"/></g></svg>
+          <div class="agents"><i>&gt;_</i><i>&gt;_</i><i>&gt;_</i><i>&gt;_</i><i>&gt;_</i></div>
+        </div>
+      </div>
+      <h2><mark class="ro">Agent Skill</mark></h2>
+      <p>Mehrere Claude-Code-Terminals arbeiten als Team. Für macOS.</p>
+      <a class="btn" href="https://github.com/maarrleeeen/claude-terminal-team/archive/refs/heads/main.zip">Skill laden</a>
+      <a class="zwei" href="https://github.com/maarrleeeen/claude-terminal-team" target="_blank" rel="noopener">Anleitung ↗</a>
+    </article>
+  </main>
 
   <footer>
     <span>© 2026 Marleen</span>
     <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
   </footer>
 </div>
+<script>
+// gerissene Papierkanten, passend zur Größe jeder Karte
+document.querySelectorAll('.papier').forEach(function(p,n){
+  var b=document.createElement('div'),i=document.createElement('i');b.className='bg';b.appendChild(i);p.prepend(b);
+  function reiss(){var s=n*77+9,r=function(){s=s*16807%2147483647;return s/2147483647},w=p.offsetWidth,h=p.offsetHeight,d=6,P=[],k,a=Math.round(w/11),c=Math.round(h/11);
+    for(k=0;k<a;k++)P.push([k/a*w,r()*d]);for(k=0;k<c;k++)P.push([w-r()*d,k/c*h]);for(k=0;k<a;k++)P.push([w-k/a*w,h-r()*d]);for(k=0;k<c;k++)P.push([r()*d,h-k/c*h]);
+    i.style.clipPath='polygon('+P.map(function(q){return q[0].toFixed(1)+'px '+q[1].toFixed(1)+'px'}).join(',')+')'}
+  reiss();if(window.ResizeObserver)new ResizeObserver(reiss).observe(p);
+});
+</script>
 </body>
 </html>
